@@ -1,2 +1,3 @@
 print("hello world")
-x=31
+x=22
+
